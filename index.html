@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Discover beauty and skincare essentials at Glow Up.">
+    <title>Glow Up | Beauty & Skincare</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="announcement">
+        COMPLIMENTARY SHIPPING ON ORDERS OVER EGP 1,500
+        · A LITTLE SELF-CARE GOES A LONG WAY
+    </div>
+    <header class="navbar">
+        <button class="icon-btn menu-toggle"
+                id="menuToggle"
+                aria-label="Open menu">
+        </button>
+        <a href="#home" class="logo">
+            Glow Up 
+            <span>BEAUTY & SKINCARE</span>
+        </a>
+        <nav class="navlinks" id="navlinks">
+            <a href="#home">HOME</a>
+            <a href="#categories">CATEGORIES</a>
+            <a href="#shop">SHOP</a>
+            <a href="#about">OUR STORY</a>
+        </nav>
+        <div class="nav-actions">
+            <button class="icon-btn" id="accountBtn">
+                <span id="accountLabel">Account</span>
+            </button>
+            <button class="icon-btn" id="cartBtn">
+                Bag
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="eyebrow">
+                </div>
+                <h1>
+                    Glow begins
+                    <br>
+                    with <em>good care.</em>
+                </h1>
+                <p>
+                    Thoughtfully selected skincare and beauty essentials
+                    to help you feel confident in the skin you're in.
+                    Make every day a little more radiant.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#shop" class="primary-btn">
+                        SHOP THE COLLECTION
+                    </a>
+                    <a href="#about" class="secondary-btn">
+                        OUR PHILOSOPHY
+                    </a>
+                </div>
+            </div>
+            <div class="hero-art">
+                <div class="hero-circle"></div>
+                <img
+                    class="hero-img"
+                    src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+                    alt="Skincare products"
+                >
+                <div class="hero-tag">
+                    A softer kind of beauty
+                </div>
+            </div>
+        </section>
+
+        <section class="benefits">
+            <div class="benefit">
+                <strong>✧ Thoughtful formulas</strong>
+                Carefully selected essentials
+            </div>
+            <div class="benefit">
+                <strong>♡ Made for your ritual</strong>
+                Everyday care, elevated
+            </div>
+            <div class="benefit">
+                <strong>♧ Beauty that feels good</strong>
+                Simple moments of self-care
+            </div>
+        </section>
+
+        <section class="section" id="categories">
+            <div class="section-head">
+                <div class="eyebrow">
+                    FIND YOUR FAVORITES
+                </div>
+                <h2>Shop by category</h2>
+                <p>
+                    Build a routine that feels like you.
+                </p>
+            </div>
+            <div class="categories">
+                <a href="#shop" class="category">
+                    <img
+                        src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=800&q=80"
+                        alt="Skincare products"
+                    >
+                    <div class="category-label">
+                        Skincare
+                    </div>
+                </a>
+                <a href="#shop" class="category">
+                    <img
+                        src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80"
+                        alt="Makeup products"
+                    >
+                    <div class="category-label">
+                        Makeup
+                    </div>
+                </a>
+                <a href="#shop" class="category">
+                    <img
+                        src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80"
+                        alt="Body care products"
+                    >
+                    <div class="category-label">
+                        Body Care
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="section products-section" id="shop">
+            <div class="section-head">
+                <div class="eyebrow">
+                    THE Glow Up EDIT
+                </div>
+                <h2>Beauty Essentials</h2>
+                <p>
+                    Little luxuries for your everyday routine.
+                </p>
+            </div>
+            <div class="product-grid" id="productGrid"></div>
+        </section>
+
+        <section class="promo" id="about">
+            <img
+                src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=900&q=85"
+                alt="Skincare routine"
+            >
+            <div class="promo-copy">
+                <div class="eyebrow">
+                    A NOTE FROM Glow Up
+                </div>
+                <h2>Beauty is a feeling.</h2>
+                <p>
+                    We believe skincare should be a moment to slow down,
+                    reconnect, and care for yourself.
+                    Discover uncomplicated essentials that make your
+                    daily ritual feel special.
+                </p>
+                <a href="#shop" class="primary-btn">
+                    EXPLORE OUR PICKS
+                </a>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="eyebrow">
+                STAY IN THE GLOW
+            </div>
+            <h2>A little beauty in your inbox</h2>
+            <p>
+                Get product updates, self-care notes and special offers.
+            </p>
+            <form id="newsletterForm">
+                <input
+                    type="email"
+                    placeholder="Your email address"
+                    aria-label="Your email address"
+                    required
+                >
+                <button type="submit">
+                    SUBSCRIBE
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-brand">
+            <div class="logo">
+                Glow Up
+            </div>
+            <p>
+                Beauty & skincare, thoughtfully chosen.
+            </p>
+        </div>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">Our Story</a>
+            <p>
+                © 2026 Glow UP. Demo Store.
+            </p>
+        </div>
+    </footer>
+
+    <div class="overlay" id="authOverlay">
+        <div class="modal">
+            <button class="close"
+                    data-close="authOverlay"
+                    aria-label="Close">
+                ×
+            </button>
+            <div id="authContent"></div>
+        </div>
+    </div>
+
+    <div class="overlay" id="cartOverlay">
+        <div class="modal cart-modal">
+            <button class="close"
+                    data-close="cartOverlay"
+                    aria-label="Close">
+                ×
+            </button>
+            <h2>Your Shopping Bag</h2>
+            <p>
+                Your little moments of self-care, all in one place.
+            </p>
+            <div id="cartContent"></div>
+        </div>
+    </div>
+
+    <div class="overlay" id="receiptOverlay">
+        <div class="modal">
+            <button class="close"
+                    data-close="receiptOverlay"
+                    aria-label="Close">
+                ×
+            </button>
+            <div id="receiptContent"></div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+</body>
+</html>

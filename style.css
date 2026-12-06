@@ -1,0 +1,1096 @@
+
+/* =========================================
+   1. GOOGLE FONTS
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+
+/* =========================================
+   2. ROOT VARIABLES (COLORS)
+========================================= */
+
+:root {
+    --rose: #c87983;
+    --rose-dark: #a95866;
+    --blush: #f8e9e8;
+    --cream: #fbf8f3;
+
+    --ink: #302b2a;
+    --muted: #817674;
+    --gold: #b99a66;
+
+    --line: #eee4df;
+    --white: #fff;
+
+    --shadow: 0 18px 50px rgba(70, 40, 35, 0.10);
+}
+
+
+/* =========================================
+   3. GLOBAL STYLES
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: 0;
+}
+
+
+/* =========================================
+   4. ANNOUNCEMENT BAR
+========================================= */
+
+.announcement {
+    background: #342d2b;
+    color: #fff;
+    text-align: center;
+    padding: 10px 15px;
+    font-size: 12px;
+    letter-spacing: 1.2px;
+}
+
+
+/* =========================================
+   5. NAVIGATION BAR
+========================================= */
+
+.navbar {
+    height: 82px;
+    padding: 0 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #fff;
+
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+    border-bottom: 1px solid var(--line);
+}
+
+/* Website Logo */
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    letter-spacing: 4px;
+    color: var(--rose-dark);
+    font-weight: 700;
+}
+
+.logo span {
+    display: block;
+    font: 9px 'DM Sans';
+    letter-spacing: 4px;
+    text-align: center;
+    color: var(--muted);
+    margin-top: -2px;
+}
+
+/* Navigation Links */
+
+.navlinks {
+    display: flex;
+    gap: 30px;
+}
+
+.navlinks a {
+    font-size: 13px;
+    text-decoration: none;
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.navlinks a:hover {
+    color: var(--rose-dark);
+}
+
+/* Navigation Buttons */
+
+.nav-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.icon-btn {
+    background: transparent;
+    color: var(--ink);
+    padding: 9px 12px;
+    font-size: 13px;
+}
+
+.cart-count {
+    background: var(--rose);
+    color: #fff;
+    border-radius: 50%;
+    font-size: 10px;
+    padding: 3px 6px;
+    margin-left: 3px;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+
+/* =========================================
+   6. HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 540px;
+    padding: 75px 8%;
+
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 40px;
+
+    background: linear-gradient(
+        110deg,
+        #f8e9e8 0%,
+        #f8e9e8 52%,
+        #f2deda 52%,
+        #f2deda 100%
+    );
+
+    overflow: hidden;
+}
+
+/* Small Heading */
+
+.eyebrow {
+    color: var(--rose-dark);
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Main Heading */
+
+.hero h1 {
+    font: 600 clamp(42px, 5vw, 68px) / 1.08 'Playfair Display', serif;
+    margin: 20px 0;
+    color: #352d2b;
+}
+
+.hero h1 em {
+    color: var(--rose-dark);
+    font-weight: 500;
+}
+
+/* Description */
+
+.hero p {
+    color: #756765;
+    line-height: 1.8;
+    max-width: 440px;
+    font-size: 15px;
+}
+
+/* Hero Buttons */
+
+.primary-btn {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+
+    background: var(--rose-dark);
+    color: #fff;
+
+    padding: 15px 26px;
+    border-radius: 3px;
+
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    transition: 0.2s;
+}
+
+.primary-btn:hover {
+    background: #874653;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+
+    background: transparent;
+    border: 1px solid var(--rose-dark);
+    color: var(--rose-dark);
+
+    padding: 14px 23px;
+    border-radius: 3px;
+
+    font-weight: 600;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 13px;
+    margin-top: 28px;
+}
+
+/* Hero Image */
+
+.hero-art {
+    height: 390px;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-circle {
+    width: 330px;
+    height: 330px;
+
+    border-radius: 50%;
+    background: #e5c4bd;
+
+    position: absolute;
+}
+
+.hero-img {
+    position: relative;
+    width: 76%;
+    height: 350px;
+
+    object-fit: cover;
+
+    border-radius: 48% 48% 5px 5px;
+    box-shadow: var(--shadow);
+
+    z-index: 1;
+}
+
+.hero-tag {
+    position: absolute;
+    z-index: 2;
+
+    bottom: 20px;
+    right: 2%;
+
+    background: #fff;
+    padding: 17px 22px;
+
+    box-shadow: var(--shadow);
+
+    font: italic 16px 'Playfair Display';
+    color: var(--rose-dark);
+}
+
+
+/* =========================================
+   7. BENEFITS SECTION
+========================================= */
+
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    padding: 26px 8%;
+    gap: 15px;
+
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+}
+
+.benefit {
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.benefit strong {
+    display: block;
+    color: var(--ink);
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+
+/* =========================================
+   8. GENERAL SECTION STYLES
+========================================= */
+
+.section {
+    padding: 78px 8%;
+}
+
+.section-head {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.section-head h2 {
+    font: 600 38px 'Playfair Display';
+    margin: 10px 0;
+}
+
+.section-head p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+
+/* =========================================
+   9. CATEGORIES SECTION
+========================================= */
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.category {
+    height: 190px;
+    position: relative;
+    overflow: hidden;
+    background: #ead8d2;
+}
+
+.category img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.category:hover img {
+    transform: scale(1.06);
+}
+
+.category-label {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    padding: 24px;
+
+    color: #fff;
+
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.55)
+    );
+
+    font: 24px 'Playfair Display';
+}
+
+
+/* =========================================
+   10. PRODUCTS SECTION
+========================================= */
+
+.products-section {
+    background: #fff;
+}
+
+/* Products Grid */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    background: #fff;
+    min-width: 0;
+}
+
+/* Product Image */
+
+.product-image {
+    height: 250px;
+    background: #f5eeeb;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.35s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+/* Product Tag */
+
+.tag {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+
+    background: #fff;
+    color: var(--rose-dark);
+
+    font-size: 10px;
+    padding: 6px 10px;
+    letter-spacing: 1px;
+}
+
+/* Product Information */
+
+.product-info {
+    padding: 15px 2px;
+}
+
+.product-type {
+    font-size: 10px;
+    color: var(--rose-dark);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.product-info h3 {
+    font: 20px 'Playfair Display';
+    margin: 7px 0;
+}
+
+.product-desc {
+    font-size: 11px;
+    color: var(--muted);
+    min-height: 30px;
+}
+
+/* Price and Add Button */
+
+.product-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 14px;
+}
+
+.price {
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.add-btn {
+    background: var(--blush);
+    color: var(--rose-dark);
+    padding: 9px 13px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.add-btn:hover {
+    background: var(--rose);
+    color: #fff;
+}
+
+
+/* =========================================
+   11. PROMO / ABOUT SECTION
+========================================= */
+
+.promo {
+    margin: 15px 8% 75px;
+
+    background: #ead8d2;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    min-height: 270px;
+    align-items: center;
+}
+
+.promo img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+}
+
+.promo-copy {
+    padding: 35px 12%;
+}
+
+.promo-copy h2 {
+    font: 36px 'Playfair Display';
+    margin: 12px 0;
+}
+
+.promo-copy p {
+    color: #756765;
+    line-height: 1.7;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   12. NEWSLETTER SECTION
+========================================= */
+
+.newsletter {
+    text-align: center;
+    padding: 65px 20px;
+    background: #f8e9e8;
+}
+
+.newsletter h2 {
+    font: 34px 'Playfair Display';
+    margin: 8px;
+}
+
+.newsletter p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.newsletter form {
+    display: flex;
+    max-width: 420px;
+    margin: 22px auto 0;
+}
+
+.newsletter input {
+    flex: 1;
+    min-width: 0;
+
+    border: 1px solid #e2ceca;
+    padding: 13px;
+
+    background: #fff;
+    outline: none;
+}
+
+.newsletter button {
+    background: var(--rose-dark);
+    color: #fff;
+    padding: 0 20px;
+}
+
+
+/* =========================================
+   13. FOOTER
+========================================= */
+
+footer {
+    padding: 45px 8%;
+
+    background: #302b2a;
+    color: #eee;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+}
+
+footer .logo {
+    color: #e5b9b7;
+}
+
+footer p {
+    font-size: 11px;
+    color: #c5b9b6;
+}
+
+footer a {
+    color: #eee;
+    text-decoration: none;
+    font-size: 12px;
+    margin-left: 18px;
+}
+
+
+/* =========================================
+   14. MODALS (LOGIN / CART / RECEIPT)
+========================================= */
+
+.overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(28, 20, 18, 0.48);
+
+    z-index: 30;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    padding: 18px;
+}
+
+.overlay.show {
+    display: flex;
+}
+
+/* Modal Box */
+
+.modal {
+    background: #fff;
+
+    width: min(460px, 100%);
+    max-height: 90vh;
+
+    overflow: auto;
+    padding: 32px;
+
+    position: relative;
+
+    box-shadow: var(--shadow);
+}
+
+.modal h2 {
+    font: 30px 'Playfair Display';
+    margin: 0 0 8px;
+}
+
+.modal p {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+/* Close Button */
+
+.close {
+    position: absolute;
+    right: 16px;
+    top: 13px;
+
+    background: transparent;
+    font-size: 24px;
+    color: var(--muted);
+}
+
+
+/* =========================================
+   15. LOGIN & REGISTRATION FORMS
+========================================= */
+
+.form-field {
+    margin: 15px 0;
+}
+
+.form-field label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.form-field input {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid var(--line);
+    outline-color: var(--rose);
+}
+
+.form-submit {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.switch-auth {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 12px;
+}
+
+.switch-auth button {
+    background: none;
+    color: var(--rose-dark);
+    font-weight: 700;
+}
+
+
+/* =========================================
+   16. SHOPPING CART
+========================================= */
+
+.cart-modal {
+    width: min(560px, 100%);
+}
+
+.cart-items {
+    max-height: 310px;
+    overflow: auto;
+    margin: 20px 0;
+}
+
+.cart-row {
+    display: grid;
+    grid-template-columns: 65px 1fr auto;
+
+    gap: 13px;
+    align-items: center;
+
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.cart-row img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+}
+
+.cart-row h4 {
+    font: 17px 'Playfair Display';
+    margin: 0 0 5px;
+}
+
+.cart-row small {
+    color: var(--muted);
+}
+
+/* Quantity Controls */
+
+.qty {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 8px;
+}
+
+.qty button {
+    background: var(--blush);
+    color: var(--rose-dark);
+
+    width: 22px;
+    height: 22px;
+}
+
+.remove {
+    background: none;
+    color: #a66;
+    font-size: 11px;
+}
+
+/* Cart Totals */
+
+.total-line {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 8px 0;
+    font-size: 13px;
+}
+
+.total-line.grand {
+    border-top: 1px solid var(--line);
+
+    font-weight: 700;
+    font-size: 17px;
+
+    margin-top: 8px;
+    padding-top: 15px;
+}
+
+.empty {
+    text-align: center;
+    padding: 35px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* =========================================
+   17. BILLING & RECEIPT
+========================================= */
+
+.receipt {
+    border: 1px dashed #d9b9b2;
+    padding: 22px;
+    margin-top: 20px;
+}
+
+.receipt h3 {
+    text-align: center;
+    font: 24px 'Playfair Display';
+    color: var(--rose-dark);
+}
+
+.receipt-row {
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 12px;
+    padding: 7px 0;
+
+    border-bottom: 1px solid var(--line);
+}
+
+.receipt-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.receipt-actions button {
+    flex: 1;
+}
+
+
+/* =========================================
+   18. TOAST NOTIFICATION
+========================================= */
+
+.toast {
+    position: fixed;
+    bottom: 22px;
+    left: 50%;
+
+    transform: translate(-50%, 20px);
+
+    background: #302b2a;
+    color: #fff;
+
+    padding: 12px 20px;
+    font-size: 12px;
+
+    opacity: 0;
+    transition: 0.3s;
+
+    z-index: 60;
+    pointer-events: none;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+
+/* =========================================
+   19. RESPONSIVE DESIGN - TABLETS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .navlinks {
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 55px 6%;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+}
+
+
+/* =========================================
+   20. RESPONSIVE DESIGN - MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+    /* Navbar */
+
+    .navbar {
+        height: 70px;
+    }
+
+    .navlinks {
+        display: none;
+
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+
+        background: #fff;
+        padding: 22px;
+
+        flex-direction: column;
+        box-shadow: var(--shadow);
+    }
+
+    .navlinks.open {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: inline-block;
+    }
+
+    .nav-actions .icon-btn {
+        padding: 7px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 52px 7%;
+        text-align: center;
+    }
+
+    .hero p {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-art {
+        height: 300px;
+    }
+
+    .hero-circle {
+        width: 250px;
+        height: 250px;
+    }
+
+    .hero-img {
+        height: 275px;
+    }
+
+    .hero-tag {
+        bottom: 0;
+    }
+
+
+    /* Benefits */
+
+    .benefits {
+        padding: 22px 4%;
+        gap: 8px;
+    }
+
+    .benefit {
+        font-size: 10px;
+    }
+
+    .benefit strong {
+        font-size: 11px;
+    }
+
+
+    /* Categories */
+
+    .categories {
+        grid-template-columns: 1fr;
+    }
+
+    .category {
+        height: 180px;
+    }
+
+
+    /* General Sections */
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .section-head h2 {
+        font-size: 31px;
+    }
+
+
+    /* Products */
+
+    .product-grid {
+        gap: 13px;
+    }
+
+    .product-image {
+        height: 190px;
+    }
+
+    .product-info h3 {
+        font-size: 17px;
+    }
+
+    .product-desc {
+        min-height: 44px;
+    }
+
+    .add-btn {
+        padding: 8px;
+    }
+
+
+    /* Promo */
+
+    .promo {
+        margin: 0 6% 55px;
+        grid-template-columns: 1fr;
+    }
+
+    .promo img {
+        height: 200px;
+    }
+
+    .promo-copy {
+        padding: 28px;
+    }
+
+
+    /* Newsletter */
+
+    .newsletter form {
+        max-width: 100%;
+    }
+
+
+    /* Footer */
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer a {
+        margin: 0 8px;
+    }
+
+}
